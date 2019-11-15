@@ -14,13 +14,14 @@ Type first /quake listlobbyspawn, now you see a list of the spawn points. To go 
 
 === Which variables i can use in Sign template?
 There are the follow varables available:
-* U+005BNAME ] - Displayed name of the Arena
-* U+005BDISPLAYNAME ] - The Display name of the Arena ( Map name )
-* \u005BMINPLAYERS ] - Minimum player that needed to start the Arena.
-* \u005BMAXPLAYERS ] - Maximum Players allowed in the Arena.
-* \u005BPLAYERS ] - Current players in Arena.
-* \u005BSTATUS ] - Status of the Arena, means InGame, Wait for Players, in Startup and more.
-* \u005BTYPE ] - Type of Arena ( Solo/Team )
+* .[NAME ] - Displayed name of the Arena
+* .[DISPLAYNAME ] - The Display name of the Arena ( Map name )
+* .[MINPLAYERS ] - Minimum player that needed to start the Arena.
+* .[MAXPLAYERS ] - Maximum Players allowed in the Arena.
+* .[PLAYERS ] - Current players in Arena.
+* .[STATUS ] - Status of the Arena, means InGame, Wait for Players, in Startup and more.
+* .[TYPE ] - Type of Arena ( Solo/Team )
+Ignore the . (dot).
 
 === Where i found the Sign templates?
 You find it in the language files in quake/languages/*.yml
