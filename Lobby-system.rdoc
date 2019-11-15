@@ -14,13 +14,13 @@ Type first /quake listlobbyspawn, now you see a list of the spawn points. To go 
 
 === Which variables i can use in Sign template?
 There are the follow varables available:
-* .[NAME ] - Displayed name of the Arena
-* .[DISPLAYNAME ] - The Display name of the Arena ( Map name )
-* .[MINPLAYERS ] - Minimum player that needed to start the Arena.
-* .[MAXPLAYERS ] - Maximum Players allowed in the Arena.
-* .[PLAYERS ] - Current players in Arena.
-* .[STATUS ] - Status of the Arena, means InGame, Wait for Players, in Startup and more.
-* .[TYPE ] - Type of Arena ( Solo/Team )
+* .[NAME] - Displayed name of the Arena
+* .[DISPLAYNAME] - The Display name of the Arena ( Map name )
+* .[MINPLAYERS] - Minimum player that needed to start the Arena.
+* .[MAXPLAYERS] - Maximum Players allowed in the Arena.
+* .[PLAYERS] - Current players in Arena.
+* .[STATUS] - Status of the Arena, means InGame, Wait for Players, in Startup and more.
+* .[TYPE] - Type of Arena ( Solo/Team )
 Ignore the . (dot).
 
 === Where i found the Sign templates?
