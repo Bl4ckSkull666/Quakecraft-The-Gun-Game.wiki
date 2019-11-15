@@ -14,8 +14,8 @@ Type first /quake listlobbyspawn, now you see a list of the spawn points. To go 
 
 === Which variables i can use in Sign template?
 There are the follow varables available:
-* \u005BNAME ] - Displayed name of the Arena
-* \u005BDISPLAYNAME ] - The Display name of the Arena ( Map name )
+* U+005BNAME ] - Displayed name of the Arena
+* U+005BDISPLAYNAME ] - The Display name of the Arena ( Map name )
 * \u005BMINPLAYERS ] - Minimum player that needed to start the Arena.
 * \u005BMAXPLAYERS ] - Maximum Players allowed in the Arena.
 * \u005BPLAYERS ] - Current players in Arena.
