@@ -24,23 +24,23 @@ There are the follow varables available:
 
 ### Where i found the Sign templates?
 You find it in the language files in quake/languages/*.yml
-* lobby-signs:
-*   arena-status:
-*     waiting: '&2Wait 4 Players'
-*     starting: '&aTick Tack'
-*     ingame: '&9in Fight'
-*   waiting:
-*     1: '&b[DISPLAYNAME]'
-*     2: '&9~~~~=[[TYPE]]=~~~~'
-*     3: '&2Needs [MINPLAYERS] Users'
-*     4: '&2to begin'
-*   starting:
-*     1: '&3[DISPLAYNAME]'
-*     2: '&9~~~~=[[TYPE]]=~~~~'
-*     3: '&k&cM&r &aStarts soon! &k&cM'
-*     4: '&a[PLAYERS] &8of &c[MAXPLAYERS]'
-*   ingame:
-*     1: '&3[DISPLAYNAME]'
-*     2: '&9~~~~=[[TYPE]]=~~~~'
-*     3: ''
-*     4: '&l&cIn Fight'
+lobby-signs:
+  arena-status:
+    waiting: '&2Wait 4 Players'
+    starting: '&aTick Tack'
+    ingame: '&9in Fight'
+  waiting:
+    1: '&b[DISPLAYNAME]'
+    2: '&9~~~~=[[TYPE]]=~~~~'
+    3: '&2Needs [MINPLAYERS] Users'
+    4: '&2to begin'
+  starting:
+    1: '&3[DISPLAYNAME]'
+    2: '&9~~~~=[[TYPE]]=~~~~'
+    3: '&k&cM&r &aStarts soon! &k&cM'
+    4: '&a[PLAYERS] &8of &c[MAXPLAYERS]'
+  ingame:
+    1: '&3[DISPLAYNAME]'
+    2: '&9~~~~=[[TYPE]]=~~~~'
+    3: ''
+    4: '&l&cIn Fight'
