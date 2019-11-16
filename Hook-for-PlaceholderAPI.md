@@ -1,7 +1,8 @@
 ### Quake is support PlaceholderAPI in both directions. You can use in language files PlaceholderAPI and Quake has PlaceholderAPI variables to use in other Plugins.
 
 
-### Which variables i can use?
+
+### Which variables are available to use?
 * %quake_kills%
 * %quake_lastkills%
 * %quake_deaths%
